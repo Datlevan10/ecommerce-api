@@ -9,6 +9,7 @@ import authRoutes from './modules/auth/auth.routes.js';
 import cartRoutes from './modules/cart/cart.routes.js';
 import customerRoutes from './modules/customer/customer.routes.js';
 import shopRoutes from './modules/shop/shop.routes.js';
+import orderRoutes from './modules/order/order.routes.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -34,6 +35,7 @@ app.use('/api/products', productRoutes);
 app.use('/api/cart', cartRoutes);
 app.use('/api/customers', customerRoutes);
 app.use('/api/shop', shopRoutes);
+app.use('/api/orders', orderRoutes);
 
 // Error handler
 app.use((err: any, req: express.Request, res: express.Response, next: express.NextFunction) => {
